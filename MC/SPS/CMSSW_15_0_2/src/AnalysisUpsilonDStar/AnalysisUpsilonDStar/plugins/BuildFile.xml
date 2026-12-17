@@ -1,0 +1,27 @@
+<use name="FWCore/Framework"/>
+<use name="FWCore/PluginManager"/>
+<use name="FWCore/ParameterSet"/>
+<use name="DataFormats/L1Trigger"/>
+<use name="DataFormats/TrackReco"/>
+<use name="DataFormats/VertexReco"/>
+<use name="DataFormats/MuonReco"/>
+<use name="DataFormats/Math"/>
+<use name="CommonTools/UtilAlgos"/>
+<use name="DataFormats/HepMCCandidate"/>
+<use name="DataFormats/PatCandidates"/>
+<use name="DataFormats/Common"/>
+<use name="CLHEP"/>
+<use name="root"/>
+<use name="RecoVertex/VertexPrimitives"/>
+<use name="RecoVertex/KalmanVertexFit"/>
+<use name="RecoVertex/PrimaryVertexProducer"/>
+<use name="RecoVertex/AdaptiveVertexFit"/>
+<use name="TrackingTools/Records"/>
+<use name="TrackingTools/TransientTrack"/>
+<use name="PhysicsTools/UtilAlgos"/>
+<use name="MagneticField/Records"/>
+<use name="MagneticField/VolumeBasedEngine"/>
+<!-- <library file="testDStarUpsilon_AOD.cc" name="testDStarUpsilon_AOD"> -->
+<library file="testDStarUpsilon_miniAOD.cc" name="testDStarUpsilon_miniAOD">
+  <flags EDM_PLUGIN="1"/>
+</library>
