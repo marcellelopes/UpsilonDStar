@@ -1,0 +1,28 @@
+DEBUG 2026-06-16 00:51:32.458 UTC: 	 CRAB Client version: v3.251020
+DEBUG 2026-06-16 00:51:32.458 UTC: 	 Running on: Linux lxplus948.cern.ch 5.14.0-687.5.3.el9_8.x86_64 #1 SMP PREEMPT_DYNAMIC Fri May 8 21:56:06 EDT 2026 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2026-06-16 00:51:32.458 UTC: 	 Not using Singularity
+DEBUG 2026-06-16 00:51:32.458 UTC: 	 Operating System: Red Hat Enterprise Linux 9.8 (Plow)
+DEBUG 2026-06-16 00:51:32.458 UTC: 	 Executing command: 'submit'
+DEBUG 2026-06-16 00:51:32.458 UTC: 	 Found CRAB cache file /afs/cern.ch/user/m/mlopesdo/.crab3
+INFO 2026-06-16 00:51:32.459 UTC: 	 Will use CRAB configuration file crab_config_AOD_AOD_Upsilon_9to100_Dstar_2023.py
+DEBUG 2026-06-16 00:51:32.459 UTC: 	 Loading CRAB configuration file.
+DEBUG 2026-06-16 00:51:32.471 UTC: 	 Will use CRAB plugin ANALYSIS (i.e. will run an analysis job type).
+ERROR 2026-06-16 00:51:32.472 UTC: 	 Task requests 4000 MB of memory, above the allowed maximum of 3000 for a 1 core(s) job.
+
+The documentation about the CRAB configuration file can be found in https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile
+ERROR 2026-06-16 00:51:32.472 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.251020.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.251020.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.251020.00/lib/CRABClient/Commands/submit.py", line 37, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.251020.00/lib/CRABClient/Commands/SubCommand.py", line 326, in __init__
+    self.loadConfig(self.options.config, self.args)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.251020.00/lib/CRABClient/Commands/SubCommand.py", line 95, in loadConfig
+    raise ConfigurationException(configmsg)
+CRABClient.ClientExceptions.ConfigurationException: Task requests 4000 MB of memory, above the allowed maximum of 3000 for a 1 core(s) job.
+
+The documentation about the CRAB configuration file can be found in https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile
+INFO 2026-06-16 00:51:32.473 UTC: 	 Log file is /afs/cern.ch/work/m/mlopesdo/MC_SPS/CMSSW_13_0_14/src/AOD/crab.log

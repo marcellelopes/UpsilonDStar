@@ -1,0 +1,738 @@
+DEBUG 2026-06-11 01:52:41.144 UTC: 	 CRAB Client version: v3.251020
+DEBUG 2026-06-11 01:52:41.145 UTC: 	 Running on: Linux lxplus910.cern.ch 5.14.0-611.55.1.el9_7.x86_64 #1 SMP PREEMPT_DYNAMIC Sat May 9 13:31:46 EDT 2026 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2026-06-11 01:52:41.145 UTC: 	 Not using Singularity
+DEBUG 2026-06-11 01:52:41.145 UTC: 	 Operating System: Red Hat Enterprise Linux 9.8 (Plow)
+DEBUG 2026-06-11 01:52:41.145 UTC: 	 Executing command: 'submit'
+DEBUG 2026-06-11 01:52:41.145 UTC: 	 Found CRAB cache file /afs/cern.ch/user/m/mlopesdo/.crab3
+INFO 2026-06-11 01:52:41.146 UTC: 	 Will use CRAB configuration file crab_config_LHE_Upsilon_9to100_Dstar_2023.py
+DEBUG 2026-06-11 01:52:41.146 UTC: 	 Loading CRAB configuration file.
+DEBUG 2026-06-11 01:52:41.156 UTC: 	 Will use CRAB plugin ANALYSIS (i.e. will run an analysis job type).
+ERROR 2026-06-11 01:52:41.156 UTC: 	 Invalid CRAB configuration:
+ when a userInputFiles list is indicated without an inputDataset
+ a valid site white list must be specified using the Site.whitelist parameter
+The documentation about the CRAB configuration file can be found in https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile
+ERROR 2026-06-11 01:52:41.156 UTC: 	 Caught ClientException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.251020.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.251020.00/bin/crab.py", line 135, in __call__
+    self.cmd = sub_cmd(self.logger, args[1:])  # the crab command to be executed
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.251020.00/lib/CRABClient/Commands/submit.py", line 37, in __init__
+    SubCommand.__init__(self, logger, cmdargs, disable_interspersed_args=True)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.251020.00/lib/CRABClient/Commands/SubCommand.py", line 326, in __init__
+    self.loadConfig(self.options.config, self.args)
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.251020.00/lib/CRABClient/Commands/SubCommand.py", line 95, in loadConfig
+    raise ConfigurationException(configmsg)
+CRABClient.ClientExceptions.ConfigurationException: Invalid CRAB configuration:
+ when a userInputFiles list is indicated without an inputDataset
+ a valid site white list must be specified using the Site.whitelist parameter
+The documentation about the CRAB configuration file can be found in https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile
+INFO 2026-06-11 01:52:41.159 UTC: 	 Log file is /afs/cern.ch/work/m/mlopesdo/MC_SPS/CMSSW_13_0_13/src/LHE/crab.log
+DEBUG 2026-06-11 01:53:53.013 UTC: 	 CRAB Client version: v3.251020
+DEBUG 2026-06-11 01:53:53.014 UTC: 	 Running on: Linux lxplus910.cern.ch 5.14.0-611.55.1.el9_7.x86_64 #1 SMP PREEMPT_DYNAMIC Sat May 9 13:31:46 EDT 2026 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2026-06-11 01:53:53.014 UTC: 	 Not using Singularity
+DEBUG 2026-06-11 01:53:53.014 UTC: 	 Operating System: Red Hat Enterprise Linux 9.8 (Plow)
+DEBUG 2026-06-11 01:53:53.014 UTC: 	 Executing command: 'checkfile'
+DEBUG 2026-06-11 01:53:53.014 UTC: 	 Found CRAB cache file /afs/cern.ch/user/m/mlopesdo/.crab3
+DEBUG 2026-06-11 01:53:53.015 UTC: 	 Checking credentials
+DEBUG 2026-06-11 01:53:53.015 UTC: 	 Found proxy file /tmp/x509up_u134116
+DEBUG 2026-06-11 01:53:53.015 UTC: 	 Making sure it has proper VOMS extension
+DEBUG 2026-06-11 01:53:53.015 UTC: 	 Executing command :
+ voms-proxy-info --vo --file /tmp/x509up_u134116
+DEBUG 2026-06-11 01:53:53.047 UTC: 	 output : cms
+
+ error: 
+ retcode : 0
+DEBUG 2026-06-11 01:53:53.047 UTC: 	 Getting proxy life time left
+DEBUG 2026-06-11 01:53:53.047 UTC: 	 Executing command :
+ voms-proxy-info --actimeleft --timeleft --file /tmp/x509up_u134116
+DEBUG 2026-06-11 01:53:53.078 UTC: 	 output : 689481
+689481
+
+ error: 
+ retcode : 0
+DEBUG 2026-06-11 01:53:53.079 UTC: 	 Proxy valid for 191:31:21 hours
+DEBUG 2026-06-11 01:53:53.079 UTC: 	 Retrieving username ...
+DEBUG 2026-06-11 01:53:53.079 UTC: 	 Retrieving username from CRIC...
+DEBUG 2026-06-11 01:53:53.907 UTC: 	 username is mlopesdo
+INFO 2026-06-11 01:53:54.619 UTC: 	 Rucio client intialized for account mlopesdo
+DEBUG 2026-06-11 01:53:54.620 UTC: 	 Command use: checkfile
+DEBUG 2026-06-11 01:53:54.620 UTC: 	 Options use: ['--lfn', 'root://eoshome-m.cern.ch:1094//eos/user/m/mlopesdo/Doutorado/Monte_Carlo/SPS/upsilon_ccbar_3s11/lhe_final/lhe_upsilon_ccbar_0001.lhe']
+DEBUG 2026-06-11 01:53:54.620 UTC: 	 Instance is None
+DEBUG 2026-06-11 01:53:54.620 UTC: 	 Server base url is None
+INFO 2026-06-11 01:53:54.620 UTC: 	 looking up LFN in DBS prod/global
+DEBUG 2026-06-11 01:53:54.620 UTC: 	 Read Url  = cmsweb.cern.ch:8443/dbs/prod/global/DBSReader/
+DEBUG 2026-06-11 01:53:54.620 UTC: 	 Write Url = cmsweb.cern.ch:8443/dbs/prod/global/DBSWriter/
+DEBUG 2026-06-11 01:53:54.620 UTC: 	 Encoded data for curl request: logical_file_name=root%3A%2F%2Feoshome-m.cern.ch%3A1094%2F%2Feos%2Fuser%2Fm%2Fmlopesdo%2FDoutorado%2FMonte_Carlo%2FSPS%2Fupsilon_ccbar_3s11%2Flhe_final%2Flhe_upsilon_ccbar_0001.lhe&validFileOnly=False&detail=True
+DEBUG 2026-06-11 01:53:54.666 UTC: 	 Sleeping 10 seconds after HTTP error.
+Error:
+:  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0*   Trying 188.185.89.202:8443...
+* Connected to cmsweb.cern.ch (188.185.89.202) port 8443 (#0)
+* ALPN, offering http/1.1
+*  CAfile: /etc/pki/tls/certs/ca-bundle.crt
+*  CApath: /etc/grid-security/certificates/
+* TLSv1.0 (OUT), TLS header, Certificate Status (22):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Client hello (1):
+} [512 bytes data]
+* TLSv1.2 (IN), TLS header, Certificate Status (22):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Server hello (2):
+{ [122 bytes data]
+* TLSv1.2 (IN), TLS header, Finished (20):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS change cipher, Change cipher spec (1):
+{ [1 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):
+{ [25 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Request CERT (13):
+{ [8668 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Certificate (11):
+{ [2064 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, CERT verify (15):
+{ [264 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Finished (20):
+{ [36 bytes data]
+* TLSv1.2 (OUT), TLS header, Finished (20):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):
+} [1 bytes data]
+* TLSv1.2 (OUT), TLS header, Supplemental data (23):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Certificate (11):
+} [6361 bytes data]
+* TLSv1.2 (OUT), TLS header, Supplemental data (23):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, CERT verify (15):
+} [264 bytes data]
+* TLSv1.2 (OUT), TLS header, Supplemental data (23):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Finished (20):
+} [36 bytes data]
+* SSL connection using TLSv1.3 / TLS_AES_128_GCM_SHA256
+* ALPN, server accepted to use http/1.1
+* Server certificate:
+*  subject: DC=ch; DC=cern; OU=computers; CN=cmsweb.cern.ch
+*  start date: Jun  3 17:33:25 2026 GMT
+*  expire date: Jul  8 17:33:25 2027 GMT
+*  subjectAltName: host "cmsweb.cern.ch" matched cert's "cmsweb.cern.ch"
+*  issuer: DC=ch; DC=cern; CN=CERN Grid Certification Authority
+*  SSL certificate verify ok.
+* TLSv1.2 (OUT), TLS header, Supplemental data (23):
+} [5 bytes data]
+> GET /dbs/prod/global/DBSReader/files?logical_file_name=root%3A%2F%2Feoshome-m.cern.ch%3A1094%2F%2Feos%2Fuser%2Fm%2Fmlopesdo%2FDoutorado%2FMonte_Carlo%2FSPS%2Fupsilon_ccbar_3s11%2Flhe_final%2Flhe_upsilon_ccbar_0001.lhe&validFileOnly=False&detail=True HTTP/1.1
+> Host: cmsweb.cern.ch:8443
+> User-Agent: CRABClient/v3.251020
+> Accept: */*
+> Content-type: application/json
+> Content-Length: 212
+> 
+} [212 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):
+{ [6475 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* Mark bundle as not supporting multiuse
+< HTTP/1.1 400 Bad Request
+< Content-Type: application/json
+< Date: Thu, 11 Jun 2026 01:53:54 GMT
+< Response-Proto: HTTP/1.1
+< Response-Status: 400 Bad Request
+< Response-Status-Code: 400
+< Response-Time: 2.727265ms
+< Response-Time-Seconds: 0.00272786
+< X-Content-Type-Options: bla
+< Transfer-Encoding: chunked
+< 
+{ [883 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+100  2745    0  2533  100   212   105k   9004 --:--:-- --:--:-- --:--:--  116k
+* Connection #0 to host cmsweb.cern.ch left intact
+[{"error":{"reason":"DBSError Code:114 Description:DBS validation error when wrong pattern is provided Function:dbs.validator.Check Message:unable to match 'logical_file_name' value 'root://eoshome-m.cern.ch:1094//eos/user/m/mlopesdo/Doutorado/Monte_Carlo/SPS/upsilon_ccbar_3s11/lhe_final/lhe_upsilon_ccbar_0001.lhe' from LFN list Error: invalid parameter(s)","message":"not str type","function":"dbs.Validate","code":113,"stacktrace":"\ngoroutine 9873737048 [running]:\ngithub.com/dmwm/dbs2go/dbs.Error({0xb2ca20?, 0xc0000944b0?}, 0x71, {0xa3fb6b, 0xc}, {0xa3fb77, 0xc})\n\t/go/src/github.com/vkuznet/dbs2go/dbs/errors.go:185 +0x99\ngithub.com/dmwm/dbs2go/dbs.Validate(0xc0000765e0?)\n\t/go/src/github.com/vkuznet/dbs2go/dbs/validator.go:335 +0x394\ngithub.com/dmwm/dbs2go/web.validateMiddleware.func1({0xb2f790, 0xc00069e198}, 0xc000caf200)\n\t/go/src/github.com/vkuznet/dbs2go/web/middlewares.go:91 +0x7b\nnet/http.HandlerFunc.ServeHTTP(0x10?, {0xb2f790?, 0xc00069e198?}, 0x41c6a5?)\n\t/usr/local/go/src/net/http/server.go:2171 +0x29\ngithub.com/dmwm/dbs2go/web.authMiddleware.func1({0xb2f790, 0xc00069e198}, 0xc000caf200)\n\t/go/src/github.com/vkuznet/dbs2go/web/middlewares.go:79 +0x363\nnet/http.HandlerFunc.ServeHTTP(0x7fe3b026f498?, {0xb2f790?, 0xc00069e198?}, 0x10?)\n\t/usr/local/go/src/net/http/server.go:2171 +0x29\ngithub.com/vkuznet/auth-proxy-server/logging.LoggingMiddleware.func1({0xb2f598, 0xc0000ea380}, 0xc000caf200)\n\t/go/pkg/mod/github.com/vkuznet/auth-proxy-s"},"http":{"method":"GET","code":400,"timestamp":"2026-06-11 01:53:54.661140146 +0000 UTC m=+2662809.628018386","path":"/dbs/prod/global/DBSReader/files?logical_file_name=root://eoshome-m.cern.ch:1094//eos/user/m/mlopesdo/Doutorado/Monte_Carlo/SPS/upsilon_ccbar_3s11/lhe_final/lhe_upsilon_ccbar_0001.lhe\u0026validFileOnly=False\u0026detail=True","user_agent":"CRABClient/v3.251020","x_forwarded_host":"cmsweb-k8s-prodsrv2.cern.ch","x_forwarded_for":"188.185.89.202","remote_addr":"188.185.38.159:36038"},"exception":400,"type":"HTTPError","message":"DBSError Code:113 Description:DBS validation error, e.g. input parameter does not match lexicon rules Function:dbs.Validate Message:not str type Error: nested DBSError Code:114 Description:DBS validation error when wrong pattern is provided Function:dbs.validator.Check Message:unable to match 'logical_file_name' value 'root://eoshome-m.cern.ch:1094//eos/user/m/mlopesdo/Doutorado/Monte_Carlo/SPS/upsilon_ccbar_3s11/lhe_final/lhe_upsilon_ccbar_0001.lhe' from LFN list Error: invalid parameter(s)"}]
+DEBUG 2026-06-11 01:53:54.717 UTC: 	 Sleeping 40 seconds after HTTP error.
+Error:
+:  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0*   Trying 188.184.89.113:8443...
+* Connected to cmsweb.cern.ch (188.184.89.113) port 8443 (#0)
+* ALPN, offering http/1.1
+*  CAfile: /etc/pki/tls/certs/ca-bundle.crt
+*  CApath: /etc/grid-security/certificates/
+* TLSv1.0 (OUT), TLS header, Certificate Status (22):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Client hello (1):
+} [512 bytes data]
+* TLSv1.2 (IN), TLS header, Certificate Status (22):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Server hello (2):
+{ [122 bytes data]
+* TLSv1.2 (IN), TLS header, Finished (20):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS change cipher, Change cipher spec (1):
+{ [1 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):
+{ [25 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Request CERT (13):
+{ [7835 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Certificate (11):
+{ [2064 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, CERT verify (15):
+{ [264 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Finished (20):
+{ [36 bytes data]
+* TLSv1.2 (OUT), TLS header, Finished (20):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):
+} [1 bytes data]
+* TLSv1.2 (OUT), TLS header, Supplemental data (23):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Certificate (11):
+} [6361 bytes data]
+* TLSv1.2 (OUT), TLS header, Supplemental data (23):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, CERT verify (15):
+} [264 bytes data]
+* TLSv1.2 (OUT), TLS header, Supplemental data (23):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Finished (20):
+} [36 bytes data]
+* SSL connection using TLSv1.3 / TLS_AES_128_GCM_SHA256
+* ALPN, server accepted to use http/1.1
+* Server certificate:
+*  subject: DC=ch; DC=cern; OU=computers; CN=cmsweb.cern.ch
+*  start date: Jun  3 17:33:25 2026 GMT
+*  expire date: Jul  8 17:33:25 2027 GMT
+*  subjectAltName: host "cmsweb.cern.ch" matched cert's "cmsweb.cern.ch"
+*  issuer: DC=ch; DC=cern; CN=CERN Grid Certification Authority
+*  SSL certificate verify ok.
+* TLSv1.2 (OUT), TLS header, Supplemental data (23):
+} [5 bytes data]
+> GET /dbs/prod/global/DBSReader/files?logical_file_name=root%3A%2F%2Feoshome-m.cern.ch%3A1094%2F%2Feos%2Fuser%2Fm%2Fmlopesdo%2FDoutorado%2FMonte_Carlo%2FSPS%2Fupsilon_ccbar_3s11%2Flhe_final%2Flhe_upsilon_ccbar_0001.lhe&validFileOnly=False&detail=True HTTP/1.1
+> Host: cmsweb.cern.ch:8443
+> User-Agent: CRABClient/v3.251020
+> Accept: */*
+> Content-type: application/json
+> Content-Length: 212
+> 
+} [212 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):
+{ [6475 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* Mark bundle as not supporting multiuse
+< HTTP/1.1 400 Bad Request
+< Content-Type: application/json
+< Date: Thu, 11 Jun 2026 01:53:54 GMT
+< Response-Proto: HTTP/1.1
+< Response-Status: 400 Bad Request
+< Response-Status-Code: 400
+< Response-Time: 3.476257ms
+< Response-Time-Seconds: 0.003476831
+< X-Content-Type-Options: bla
+< Transfer-Encoding: chunked
+< 
+{ [882 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+100  2743    0  2531  100   212  98135   8219 --:--:-- --:--:-- --:--:--  107k
+* Connection #0 to host cmsweb.cern.ch left intact
+[{"error":{"reason":"DBSError Code:114 Description:DBS validation error when wrong pattern is provided Function:dbs.validator.Check Message:unable to match 'logical_file_name' value 'root://eoshome-m.cern.ch:1094//eos/user/m/mlopesdo/Doutorado/Monte_Carlo/SPS/upsilon_ccbar_3s11/lhe_final/lhe_upsilon_ccbar_0001.lhe' from LFN list Error: invalid parameter(s)","message":"not str type","function":"dbs.Validate","code":113,"stacktrace":"\ngoroutine 8266921413 [running]:\ngithub.com/dmwm/dbs2go/dbs.Error({0xb2ca20?, 0xc000094140?}, 0x71, {0xa3fb6b, 0xc}, {0xa3fb77, 0xc})\n\t/go/src/github.com/vkuznet/dbs2go/dbs/errors.go:185 +0x99\ngithub.com/dmwm/dbs2go/dbs.Validate(0xc0000705e0?)\n\t/go/src/github.com/vkuznet/dbs2go/dbs/validator.go:335 +0x394\ngithub.com/dmwm/dbs2go/web.validateMiddleware.func1({0xb2f790, 0xc000a900d8}, 0xc0002cb680)\n\t/go/src/github.com/vkuznet/dbs2go/web/middlewares.go:91 +0x7b\nnet/http.HandlerFunc.ServeHTTP(0x10?, {0xb2f790?, 0xc000a900d8?}, 0x41c6a5?)\n\t/usr/local/go/src/net/http/server.go:2171 +0x29\ngithub.com/dmwm/dbs2go/web.authMiddleware.func1({0xb2f790, 0xc000a900d8}, 0xc0002cb680)\n\t/go/src/github.com/vkuznet/dbs2go/web/middlewares.go:79 +0x363\nnet/http.HandlerFunc.ServeHTTP(0x7f37b09c2b28?, {0xb2f790?, 0xc000a900d8?}, 0x10?)\n\t/usr/local/go/src/net/http/server.go:2171 +0x29\ngithub.com/vkuznet/auth-proxy-server/logging.LoggingMiddleware.func1({0xb2f598, 0xc0006bc000}, 0xc0002cb680)\n\t/go/pkg/mod/github.com/vkuznet/auth-proxy-s"},"http":{"method":"GET","code":400,"timestamp":"2026-06-11 01:53:54.710976914 +0000 UTC m=+2341349.566619039","path":"/dbs/prod/global/DBSReader/files?logical_file_name=root://eoshome-m.cern.ch:1094//eos/user/m/mlopesdo/Doutorado/Monte_Carlo/SPS/upsilon_ccbar_3s11/lhe_final/lhe_upsilon_ccbar_0001.lhe\u0026validFileOnly=False\u0026detail=True","user_agent":"CRABClient/v3.251020","x_forwarded_host":"cmsweb-k8s-prodsrv2.cern.ch","x_forwarded_for":"188.184.89.113","remote_addr":"10.100.27.64:37566"},"exception":400,"type":"HTTPError","message":"DBSError Code:113 Description:DBS validation error, e.g. input parameter does not match lexicon rules Function:dbs.Validate Message:not str type Error: nested DBSError Code:114 Description:DBS validation error when wrong pattern is provided Function:dbs.validator.Check Message:unable to match 'logical_file_name' value 'root://eoshome-m.cern.ch:1094//eos/user/m/mlopesdo/Doutorado/Monte_Carlo/SPS/upsilon_ccbar_3s11/lhe_final/lhe_upsilon_ccbar_0001.lhe' from LFN list Error: invalid parameter(s)"}]
+INFO 2026-06-11 01:53:54.763 UTC: 	 Fatal error trying to connect to https://cmsweb.cern.ch:8443/dbs/prod/global/DBSReader/files?logical_file_name=root%3A%2F%2Feoshome-m.cern.ch%3A1094%2F%2Feos%2Fuser%2Fm%2Fmlopesdo%2FDoutorado%2FMonte_Carlo%2FSPS%2Fupsilon_ccbar_3s11%2Flhe_final%2Flhe_upsilon_ccbar_0001.lhe&validFileOnly=False&detail=True using logical_file_name=root%3A%2F%2Feoshome-m.cern.ch%3A1094%2F%2Feos%2Fuser%2Fm%2Fmlopesdo%2FDoutorado%2FMonte_Carlo%2FSPS%2Fupsilon_ccbar_3s11%2Flhe_final%2Flhe_upsilon_ccbar_0001.lhe&validFileOnly=False&detail=True.
+exit code from curl = 0
+HTTP code/reason = 400/Bad Request .  stdout:
+[{"error":{"reason":"DBSError Code:114 Description:DBS validation error when wrong pattern is provided Function:dbs.validator.Check Message:unable to match 'logical_file_name' value 'root://eoshome-m.cern.ch:1094//eos/user/m/mlopesdo/Doutorado/Monte_Carlo/SPS/upsilon_ccbar_3s11/lhe_final/lhe_upsilon_ccbar_0001.lhe' from LFN list Error: invalid parameter(s)","message":"not str type","function":"dbs.Validate","code":113,"stacktrace":"\ngoroutine 9886342610 [running]:\ngithub.com/dmwm/dbs2go/dbs.Error({0xb2ca20?, 0xc000788640?}, 0x71, {0xa3fb6b, 0xc}, {0xa3fb77, 0xc})\n\t/go/src/github.com/vkuznet/dbs2go/dbs/errors.go:185 +0x99\ngithub.com/dmwm/dbs2go/dbs.Validate(0xc0005985e0?)\n\t/go/src/github.com/vkuznet/dbs2go/dbs/validator.go:335 +0x394\ngithub.com/dmwm/dbs2go/web.validateMiddleware.func1({0xb2f790, 0xc000012b10}, 0xc0006be360)\n\t/go/src/github.com/vkuznet/dbs2go/web/middlewares.go:91 +0x7b\nnet/http.HandlerFunc.ServeHTTP(0x10?, {0xb2f790?, 0xc000012b10?}, 0x41c6a5?)\n\t/usr/local/go/src/net/http/server.go:2171 +0x29\ngithub.com/dmwm/dbs2go/web.authMiddleware.func1({0xb2f790, 0xc000012b10}, 0xc0006be360)\n\t/go/src/github.com/vkuznet/dbs2go/web/middlewares.go:79 +0x363\nnet/http.HandlerFunc.ServeHTTP(0x7f5c3389a578?, {0xb2f790?, 0xc000012b10?}, 0x10?)\n\t/usr/local/go/src/net/http/server.go:2171 +0x29\ngithub.com/vkuznet/auth-proxy-server/logging.LoggingMiddleware.func1({0xb2f598, 0xc0001581c0}, 0xc0006be360)\n\t/go/pkg/mod/github.com/vkuznet/auth-proxy-s"},"http":{"method":"GET","code":400,"timestamp":"2026-06-11 01:53:54.758827461 +0000 UTC m=+2662806.018835837","path":"/dbs/prod/global/DBSReader/files?logical_file_name=root://eoshome-m.cern.ch:1094//eos/user/m/mlopesdo/Doutorado/Monte_Carlo/SPS/upsilon_ccbar_3s11/lhe_final/lhe_upsilon_ccbar_0001.lhe\u0026validFileOnly=False\u0026detail=True","user_agent":"CRABClient/v3.251020","x_forwarded_host":"cmsweb-k8s-prodsrv2.cern.ch","x_forwarded_for":"188.184.75.82","remote_addr":"10.100.216.64:55518"},"exception":400,"type":"HTTPError","message":"DBSError Code:113 Description:DBS validation error, e.g. input parameter does not match lexicon rules Function:dbs.Validate Message:not str type Error: nested DBSError Code:114 Description:DBS validation error when wrong pattern is provided Function:dbs.validator.Check Message:unable to match 'logical_file_name' value 'root://eoshome-m.cern.ch:1094//eos/user/m/mlopesdo/Doutorado/Monte_Carlo/SPS/upsilon_ccbar_3s11/lhe_final/lhe_upsilon_ccbar_0001.lhe' from LFN list Error: invalid parameter(s)"}]
+INFO 2026-06-11 01:53:54.763 UTC: 	 The server answered with an error.
+DEBUG 2026-06-11 01:53:54.763 UTC: 	 
+ERROR 2026-06-11 01:53:54.763 UTC: 	 Caught RESTInterfaceException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.251020.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.251020.00/bin/crab.py", line 142, in __call__
+    returnDict = self.cmd()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.251020.00/lib/CRABClient/Commands/checkfile.py", line 55, in __call__
+    found, validInDBS = self.checkFileInDBS()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.251020.00/lib/CRABClient/Commands/checkfile.py", line 124, in checkFileInDBS
+    fs, rc, msg = dbsReader.get(uri="files", data=urlencode(query))
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.251020.00/lib/CRABClient/RestInterfaces.py", line 133, in get
+    return self.makeRequest(uri=uri, data=data, verb='GET')
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.251020.00/lib/CRABClient/RestInterfaces.py", line 237, in makeRequest
+    raise RESTInterfaceException(stderr)
+CRABClient.ClientExceptions.RESTInterfaceException:   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0*   Trying 188.184.75.82:8443...
+* Connected to cmsweb.cern.ch (188.184.75.82) port 8443 (#0)
+* ALPN, offering http/1.1
+*  CAfile: /etc/pki/tls/certs/ca-bundle.crt
+*  CApath: /etc/grid-security/certificates/
+* TLSv1.0 (OUT), TLS header, Certificate Status (22):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Client hello (1):
+} [512 bytes data]
+* TLSv1.2 (IN), TLS header, Certificate Status (22):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Server hello (2):
+{ [122 bytes data]
+* TLSv1.2 (IN), TLS header, Finished (20):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS change cipher, Change cipher spec (1):
+{ [1 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):
+{ [25 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Request CERT (13):
+{ [8668 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Certificate (11):
+{ [2064 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, CERT verify (15):
+{ [264 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Finished (20):
+{ [36 bytes data]
+* TLSv1.2 (OUT), TLS header, Finished (20):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):
+} [1 bytes data]
+* TLSv1.2 (OUT), TLS header, Supplemental data (23):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Certificate (11):
+} [6361 bytes data]
+* TLSv1.2 (OUT), TLS header, Supplemental data (23):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, CERT verify (15):
+} [264 bytes data]
+* TLSv1.2 (OUT), TLS header, Supplemental data (23):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Finished (20):
+} [36 bytes data]
+* SSL connection using TLSv1.3 / TLS_AES_128_GCM_SHA256
+* ALPN, server accepted to use http/1.1
+* Server certificate:
+*  subject: DC=ch; DC=cern; OU=computers; CN=cmsweb.cern.ch
+*  start date: Jun  3 17:33:25 2026 GMT
+*  expire date: Jul  8 17:33:25 2027 GMT
+*  subjectAltName: host "cmsweb.cern.ch" matched cert's "cmsweb.cern.ch"
+*  issuer: DC=ch; DC=cern; CN=CERN Grid Certification Authority
+*  SSL certificate verify ok.
+* TLSv1.2 (OUT), TLS header, Supplemental data (23):
+} [5 bytes data]
+> GET /dbs/prod/global/DBSReader/files?logical_file_name=root%3A%2F%2Feoshome-m.cern.ch%3A1094%2F%2Feos%2Fuser%2Fm%2Fmlopesdo%2FDoutorado%2FMonte_Carlo%2FSPS%2Fupsilon_ccbar_3s11%2Flhe_final%2Flhe_upsilon_ccbar_0001.lhe&validFileOnly=False&detail=True HTTP/1.1
+> Host: cmsweb.cern.ch:8443
+> User-Agent: CRABClient/v3.251020
+> Accept: */*
+> Content-type: application/json
+> Content-Length: 212
+> 
+} [212 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):
+{ [6475 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* Mark bundle as not supporting multiuse
+< HTTP/1.1 400 Bad Request
+< Content-Type: application/json
+< Date: Thu, 11 Jun 2026 01:53:54 GMT
+< Response-Proto: HTTP/1.1
+< Response-Status: 400 Bad Request
+< Response-Status-Code: 400
+< Response-Time: 3.411632ms
+< Response-Time-Seconds: 0.003412193
+< X-Content-Type-Options: bla
+< Transfer-Encoding: chunked
+< 
+{ [882 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+100  2743    0  2531  100   212    98k   8458 --:--:-- --:--:-- --:--:--  111k
+* Connection #0 to host cmsweb.cern.ch left intact
+[{"error":{"reason":"DBSError Code:114 Description:DBS validation error when wrong pattern is provided Function:dbs.validator.Check Message:unable to match 'logical_file_name' value 'root://eoshome-m.cern.ch:1094//eos/user/m/mlopesdo/Doutorado/Monte_Carlo/SPS/upsilon_ccbar_3s11/lhe_final/lhe_upsilon_ccbar_0001.lhe' from LFN list Error: invalid parameter(s)","message":"not str type","function":"dbs.Validate","code":113,"stacktrace":"\ngoroutine 9886342610 [running]:\ngithub.com/dmwm/dbs2go/dbs.Error({0xb2ca20?, 0xc000788640?}, 0x71, {0xa3fb6b, 0xc}, {0xa3fb77, 0xc})\n\t/go/src/github.com/vkuznet/dbs2go/dbs/errors.go:185 +0x99\ngithub.com/dmwm/dbs2go/dbs.Validate(0xc0005985e0?)\n\t/go/src/github.com/vkuznet/dbs2go/dbs/validator.go:335 +0x394\ngithub.com/dmwm/dbs2go/web.validateMiddleware.func1({0xb2f790, 0xc000012b10}, 0xc0006be360)\n\t/go/src/github.com/vkuznet/dbs2go/web/middlewares.go:91 +0x7b\nnet/http.HandlerFunc.ServeHTTP(0x10?, {0xb2f790?, 0xc000012b10?}, 0x41c6a5?)\n\t/usr/local/go/src/net/http/server.go:2171 +0x29\ngithub.com/dmwm/dbs2go/web.authMiddleware.func1({0xb2f790, 0xc000012b10}, 0xc0006be360)\n\t/go/src/github.com/vkuznet/dbs2go/web/middlewares.go:79 +0x363\nnet/http.HandlerFunc.ServeHTTP(0x7f5c3389a578?, {0xb2f790?, 0xc000012b10?}, 0x10?)\n\t/usr/local/go/src/net/http/server.go:2171 +0x29\ngithub.com/vkuznet/auth-proxy-server/logging.LoggingMiddleware.func1({0xb2f598, 0xc0001581c0}, 0xc0006be360)\n\t/go/pkg/mod/github.com/vkuznet/auth-proxy-s"},"http":{"method":"GET","code":400,"timestamp":"2026-06-11 01:53:54.758827461 +0000 UTC m=+2662806.018835837","path":"/dbs/prod/global/DBSReader/files?logical_file_name=root://eoshome-m.cern.ch:1094//eos/user/m/mlopesdo/Doutorado/Monte_Carlo/SPS/upsilon_ccbar_3s11/lhe_final/lhe_upsilon_ccbar_0001.lhe\u0026validFileOnly=False\u0026detail=True","user_agent":"CRABClient/v3.251020","x_forwarded_host":"cmsweb-k8s-prodsrv2.cern.ch","x_forwarded_for":"188.184.75.82","remote_addr":"10.100.216.64:55518"},"exception":400,"type":"HTTPError","message":"DBSError Code:113 Description:DBS validation error, e.g. input parameter does not match lexicon rules Function:dbs.Validate Message:not str type Error: nested DBSError Code:114 Description:DBS validation error when wrong pattern is provided Function:dbs.validator.Check Message:unable to match 'logical_file_name' value 'root://eoshome-m.cern.ch:1094//eos/user/m/mlopesdo/Doutorado/Monte_Carlo/SPS/upsilon_ccbar_3s11/lhe_final/lhe_upsilon_ccbar_0001.lhe' from LFN list Error: invalid parameter(s)"}]
+DEBUG 2026-06-11 01:54:28.746 UTC: 	 CRAB Client version: v3.251020
+DEBUG 2026-06-11 01:54:28.746 UTC: 	 Running on: Linux lxplus910.cern.ch 5.14.0-611.55.1.el9_7.x86_64 #1 SMP PREEMPT_DYNAMIC Sat May 9 13:31:46 EDT 2026 x86_64 x86_64 x86_64 GNU/Linux
+DEBUG 2026-06-11 01:54:28.746 UTC: 	 Not using Singularity
+DEBUG 2026-06-11 01:54:28.746 UTC: 	 Operating System: Red Hat Enterprise Linux 9.8 (Plow)
+DEBUG 2026-06-11 01:54:28.747 UTC: 	 Executing command: 'checkfile'
+DEBUG 2026-06-11 01:54:28.747 UTC: 	 Found CRAB cache file /afs/cern.ch/user/m/mlopesdo/.crab3
+DEBUG 2026-06-11 01:54:28.747 UTC: 	 Checking credentials
+DEBUG 2026-06-11 01:54:28.747 UTC: 	 Found proxy file /tmp/x509up_u134116
+DEBUG 2026-06-11 01:54:28.747 UTC: 	 Making sure it has proper VOMS extension
+DEBUG 2026-06-11 01:54:28.747 UTC: 	 Executing command :
+ voms-proxy-info --vo --file /tmp/x509up_u134116
+DEBUG 2026-06-11 01:54:28.774 UTC: 	 output : cms
+
+ error: 
+ retcode : 0
+DEBUG 2026-06-11 01:54:28.775 UTC: 	 Getting proxy life time left
+DEBUG 2026-06-11 01:54:28.775 UTC: 	 Executing command :
+ voms-proxy-info --actimeleft --timeleft --file /tmp/x509up_u134116
+DEBUG 2026-06-11 01:54:28.800 UTC: 	 output : 689446
+689446
+
+ error: 
+ retcode : 0
+DEBUG 2026-06-11 01:54:28.800 UTC: 	 Proxy valid for 191:30:46 hours
+DEBUG 2026-06-11 01:54:28.800 UTC: 	 Retrieving username ...
+DEBUG 2026-06-11 01:54:28.801 UTC: 	 Retrieving username from CRIC...
+DEBUG 2026-06-11 01:54:29.706 UTC: 	 username is mlopesdo
+INFO 2026-06-11 01:54:30.510 UTC: 	 Rucio client intialized for account mlopesdo
+DEBUG 2026-06-11 01:54:30.510 UTC: 	 Command use: checkfile
+DEBUG 2026-06-11 01:54:30.510 UTC: 	 Options use: ['--lfn', 'root://eoshome-m.cern.ch:1094//eos/user/m/mlopesdo/Doutorado/Monte_Carlo/SPS/upsilon_ccbar_3s11/lhe_final/lhe_upsilon_ccbar_0001.lhe']
+DEBUG 2026-06-11 01:54:30.510 UTC: 	 Instance is None
+DEBUG 2026-06-11 01:54:30.510 UTC: 	 Server base url is None
+INFO 2026-06-11 01:54:30.510 UTC: 	 looking up LFN in DBS prod/global
+DEBUG 2026-06-11 01:54:30.510 UTC: 	 Read Url  = cmsweb.cern.ch:8443/dbs/prod/global/DBSReader/
+DEBUG 2026-06-11 01:54:30.510 UTC: 	 Write Url = cmsweb.cern.ch:8443/dbs/prod/global/DBSWriter/
+DEBUG 2026-06-11 01:54:30.510 UTC: 	 Encoded data for curl request: logical_file_name=root%3A%2F%2Feoshome-m.cern.ch%3A1094%2F%2Feos%2Fuser%2Fm%2Fmlopesdo%2FDoutorado%2FMonte_Carlo%2FSPS%2Fupsilon_ccbar_3s11%2Flhe_final%2Flhe_upsilon_ccbar_0001.lhe&validFileOnly=False&detail=True
+DEBUG 2026-06-11 01:54:30.578 UTC: 	 Sleeping 21 seconds after HTTP error.
+Error:
+:  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0*   Trying 188.184.89.113:8443...
+* Connected to cmsweb.cern.ch (188.184.89.113) port 8443 (#0)
+* ALPN, offering http/1.1
+*  CAfile: /etc/pki/tls/certs/ca-bundle.crt
+*  CApath: /etc/grid-security/certificates/
+* TLSv1.0 (OUT), TLS header, Certificate Status (22):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Client hello (1):
+} [512 bytes data]
+* TLSv1.2 (IN), TLS header, Certificate Status (22):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Server hello (2):
+{ [122 bytes data]
+* TLSv1.2 (IN), TLS header, Finished (20):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS change cipher, Change cipher spec (1):
+{ [1 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):
+{ [25 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Request CERT (13):
+{ [7835 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Certificate (11):
+{ [2064 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, CERT verify (15):
+{ [264 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Finished (20):
+{ [36 bytes data]
+* TLSv1.2 (OUT), TLS header, Finished (20):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):
+} [1 bytes data]
+* TLSv1.2 (OUT), TLS header, Supplemental data (23):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Certificate (11):
+} [6361 bytes data]
+* TLSv1.2 (OUT), TLS header, Supplemental data (23):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, CERT verify (15):
+} [264 bytes data]
+* TLSv1.2 (OUT), TLS header, Supplemental data (23):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Finished (20):
+} [36 bytes data]
+* SSL connection using TLSv1.3 / TLS_AES_128_GCM_SHA256
+* ALPN, server accepted to use http/1.1
+* Server certificate:
+*  subject: DC=ch; DC=cern; OU=computers; CN=cmsweb.cern.ch
+*  start date: Jun  3 17:33:25 2026 GMT
+*  expire date: Jul  8 17:33:25 2027 GMT
+*  subjectAltName: host "cmsweb.cern.ch" matched cert's "cmsweb.cern.ch"
+*  issuer: DC=ch; DC=cern; CN=CERN Grid Certification Authority
+*  SSL certificate verify ok.
+* TLSv1.2 (OUT), TLS header, Supplemental data (23):
+} [5 bytes data]
+> GET /dbs/prod/global/DBSReader/files?logical_file_name=root%3A%2F%2Feoshome-m.cern.ch%3A1094%2F%2Feos%2Fuser%2Fm%2Fmlopesdo%2FDoutorado%2FMonte_Carlo%2FSPS%2Fupsilon_ccbar_3s11%2Flhe_final%2Flhe_upsilon_ccbar_0001.lhe&validFileOnly=False&detail=True HTTP/1.1
+> Host: cmsweb.cern.ch:8443
+> User-Agent: CRABClient/v3.251020
+> Accept: */*
+> Content-type: application/json
+> Content-Length: 212
+> 
+} [212 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):
+{ [6475 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* Mark bundle as not supporting multiuse
+< HTTP/1.1 400 Bad Request
+< Content-Type: application/json
+< Date: Thu, 11 Jun 2026 01:54:30 GMT
+< Response-Proto: HTTP/1.1
+< Response-Status: 400 Bad Request
+< Response-Status-Code: 400
+< Response-Time: 4.502254ms
+< Response-Time-Seconds: 0.004502772
+< X-Content-Type-Options: bla
+< Transfer-Encoding: chunked
+< 
+{ [882 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+100  2743    0  2531  100   212   102k   8774 --:--:-- --:--:-- --:--:--  111k
+* Connection #0 to host cmsweb.cern.ch left intact
+[{"error":{"reason":"DBSError Code:114 Description:DBS validation error when wrong pattern is provided Function:dbs.validator.Check Message:unable to match 'logical_file_name' value 'root://eoshome-m.cern.ch:1094//eos/user/m/mlopesdo/Doutorado/Monte_Carlo/SPS/upsilon_ccbar_3s11/lhe_final/lhe_upsilon_ccbar_0001.lhe' from LFN list Error: invalid parameter(s)","message":"not str type","function":"dbs.Validate","code":113,"stacktrace":"\ngoroutine 9895277110 [running]:\ngithub.com/dmwm/dbs2go/dbs.Error({0xb2ca20?, 0xc00129c0f0?}, 0x71, {0xa3fb6b, 0xc}, {0xa3fb77, 0xc})\n\t/go/src/github.com/vkuznet/dbs2go/dbs/errors.go:185 +0x99\ngithub.com/dmwm/dbs2go/dbs.Validate(0xc0009ab5e0?)\n\t/go/src/github.com/vkuznet/dbs2go/dbs/validator.go:335 +0x394\ngithub.com/dmwm/dbs2go/web.validateMiddleware.func1({0xb2f790, 0xc000012918}, 0xc000908240)\n\t/go/src/github.com/vkuznet/dbs2go/web/middlewares.go:91 +0x7b\nnet/http.HandlerFunc.ServeHTTP(0x10?, {0xb2f790?, 0xc000012918?}, 0x41c6a5?)\n\t/usr/local/go/src/net/http/server.go:2171 +0x29\ngithub.com/dmwm/dbs2go/web.authMiddleware.func1({0xb2f790, 0xc000012918}, 0xc000908240)\n\t/go/src/github.com/vkuznet/dbs2go/web/middlewares.go:79 +0x363\nnet/http.HandlerFunc.ServeHTTP(0x7ff12011f9e8?, {0xb2f790?, 0xc000012918?}, 0x10?)\n\t/usr/local/go/src/net/http/server.go:2171 +0x29\ngithub.com/vkuznet/auth-proxy-server/logging.LoggingMiddleware.func1({0xb2f598, 0xc00095e000}, 0xc000908240)\n\t/go/pkg/mod/github.com/vkuznet/auth-proxy-s"},"http":{"method":"GET","code":400,"timestamp":"2026-06-11 01:54:30.570907184 +0000 UTC m=+2662845.307011944","path":"/dbs/prod/global/DBSReader/files?logical_file_name=root://eoshome-m.cern.ch:1094//eos/user/m/mlopesdo/Doutorado/Monte_Carlo/SPS/upsilon_ccbar_3s11/lhe_final/lhe_upsilon_ccbar_0001.lhe\u0026validFileOnly=False\u0026detail=True","user_agent":"CRABClient/v3.251020","x_forwarded_host":"cmsweb-k8s-prodsrv2.cern.ch","x_forwarded_for":"188.184.89.113","remote_addr":"10.100.27.64:51556"},"exception":400,"type":"HTTPError","message":"DBSError Code:113 Description:DBS validation error, e.g. input parameter does not match lexicon rules Function:dbs.Validate Message:not str type Error: nested DBSError Code:114 Description:DBS validation error when wrong pattern is provided Function:dbs.validator.Check Message:unable to match 'logical_file_name' value 'root://eoshome-m.cern.ch:1094//eos/user/m/mlopesdo/Doutorado/Monte_Carlo/SPS/upsilon_ccbar_3s11/lhe_final/lhe_upsilon_ccbar_0001.lhe' from LFN list Error: invalid parameter(s)"}]
+DEBUG 2026-06-11 01:54:30.623 UTC: 	 Sleeping 35 seconds after HTTP error.
+Error:
+:  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0*   Trying 188.184.89.113:8443...
+* Connected to cmsweb.cern.ch (188.184.89.113) port 8443 (#0)
+* ALPN, offering http/1.1
+*  CAfile: /etc/pki/tls/certs/ca-bundle.crt
+*  CApath: /etc/grid-security/certificates/
+* TLSv1.0 (OUT), TLS header, Certificate Status (22):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Client hello (1):
+} [512 bytes data]
+* TLSv1.2 (IN), TLS header, Certificate Status (22):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Server hello (2):
+{ [122 bytes data]
+* TLSv1.2 (IN), TLS header, Finished (20):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS change cipher, Change cipher spec (1):
+{ [1 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):
+{ [25 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Request CERT (13):
+{ [7835 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Certificate (11):
+{ [2064 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, CERT verify (15):
+{ [264 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Finished (20):
+{ [36 bytes data]
+* TLSv1.2 (OUT), TLS header, Finished (20):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):
+} [1 bytes data]
+* TLSv1.2 (OUT), TLS header, Supplemental data (23):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Certificate (11):
+} [6361 bytes data]
+* TLSv1.2 (OUT), TLS header, Supplemental data (23):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, CERT verify (15):
+} [264 bytes data]
+* TLSv1.2 (OUT), TLS header, Supplemental data (23):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Finished (20):
+} [36 bytes data]
+* SSL connection using TLSv1.3 / TLS_AES_128_GCM_SHA256
+* ALPN, server accepted to use http/1.1
+* Server certificate:
+*  subject: DC=ch; DC=cern; OU=computers; CN=cmsweb.cern.ch
+*  start date: Jun  3 17:33:25 2026 GMT
+*  expire date: Jul  8 17:33:25 2027 GMT
+*  subjectAltName: host "cmsweb.cern.ch" matched cert's "cmsweb.cern.ch"
+*  issuer: DC=ch; DC=cern; CN=CERN Grid Certification Authority
+*  SSL certificate verify ok.
+* TLSv1.2 (OUT), TLS header, Supplemental data (23):
+} [5 bytes data]
+> GET /dbs/prod/global/DBSReader/files?logical_file_name=root%3A%2F%2Feoshome-m.cern.ch%3A1094%2F%2Feos%2Fuser%2Fm%2Fmlopesdo%2FDoutorado%2FMonte_Carlo%2FSPS%2Fupsilon_ccbar_3s11%2Flhe_final%2Flhe_upsilon_ccbar_0001.lhe&validFileOnly=False&detail=True HTTP/1.1
+> Host: cmsweb.cern.ch:8443
+> User-Agent: CRABClient/v3.251020
+> Accept: */*
+> Content-type: application/json
+> Content-Length: 212
+> 
+} [212 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):
+{ [6475 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* Mark bundle as not supporting multiuse
+< HTTP/1.1 400 Bad Request
+< Content-Type: application/json
+< Date: Thu, 11 Jun 2026 01:54:30 GMT
+< Response-Proto: HTTP/1.1
+< Response-Status: 400 Bad Request
+< Response-Status-Code: 400
+< Response-Time: 3.383907ms
+< Response-Time-Seconds: 0.003384493
+< X-Content-Type-Options: bla
+< Transfer-Encoding: chunked
+< 
+{ [882 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+100  2742    0  2530  100   212   106k   9133 --:--:-- --:--:-- --:--:--  116k
+* Connection #0 to host cmsweb.cern.ch left intact
+[{"error":{"reason":"DBSError Code:114 Description:DBS validation error when wrong pattern is provided Function:dbs.validator.Check Message:unable to match 'logical_file_name' value 'root://eoshome-m.cern.ch:1094//eos/user/m/mlopesdo/Doutorado/Monte_Carlo/SPS/upsilon_ccbar_3s11/lhe_final/lhe_upsilon_ccbar_0001.lhe' from LFN list Error: invalid parameter(s)","message":"not str type","function":"dbs.Validate","code":113,"stacktrace":"\ngoroutine 9886345902 [running]:\ngithub.com/dmwm/dbs2go/dbs.Error({0xb2ca20?, 0xc000094910?}, 0x71, {0xa3fb6b, 0xc}, {0xa3fb77, 0xc})\n\t/go/src/github.com/vkuznet/dbs2go/dbs/errors.go:185 +0x99\ngithub.com/dmwm/dbs2go/dbs.Validate(0xc0007b25e0?)\n\t/go/src/github.com/vkuznet/dbs2go/dbs/validator.go:335 +0x394\ngithub.com/dmwm/dbs2go/web.validateMiddleware.func1({0xb2f790, 0xc000b88528}, 0xc000733e60)\n\t/go/src/github.com/vkuznet/dbs2go/web/middlewares.go:91 +0x7b\nnet/http.HandlerFunc.ServeHTTP(0x10?, {0xb2f790?, 0xc000b88528?}, 0x41c6a5?)\n\t/usr/local/go/src/net/http/server.go:2171 +0x29\ngithub.com/dmwm/dbs2go/web.authMiddleware.func1({0xb2f790, 0xc000b88528}, 0xc000733e60)\n\t/go/src/github.com/vkuznet/dbs2go/web/middlewares.go:79 +0x363\nnet/http.HandlerFunc.ServeHTTP(0x7f5be860c6a8?, {0xb2f790?, 0xc000b88528?}, 0x10?)\n\t/usr/local/go/src/net/http/server.go:2171 +0x29\ngithub.com/vkuznet/auth-proxy-server/logging.LoggingMiddleware.func1({0xb2f598, 0xc0000ee540}, 0xc000733e60)\n\t/go/pkg/mod/github.com/vkuznet/auth-proxy-s"},"http":{"method":"GET","code":400,"timestamp":"2026-06-11 01:54:30.61647377 +0000 UTC m=+2662841.876482157","path":"/dbs/prod/global/DBSReader/files?logical_file_name=root://eoshome-m.cern.ch:1094//eos/user/m/mlopesdo/Doutorado/Monte_Carlo/SPS/upsilon_ccbar_3s11/lhe_final/lhe_upsilon_ccbar_0001.lhe\u0026validFileOnly=False\u0026detail=True","user_agent":"CRABClient/v3.251020","x_forwarded_host":"cmsweb-k8s-prodsrv2.cern.ch","x_forwarded_for":"188.184.89.113","remote_addr":"10.100.27.64:50276"},"exception":400,"type":"HTTPError","message":"DBSError Code:113 Description:DBS validation error, e.g. input parameter does not match lexicon rules Function:dbs.Validate Message:not str type Error: nested DBSError Code:114 Description:DBS validation error when wrong pattern is provided Function:dbs.validator.Check Message:unable to match 'logical_file_name' value 'root://eoshome-m.cern.ch:1094//eos/user/m/mlopesdo/Doutorado/Monte_Carlo/SPS/upsilon_ccbar_3s11/lhe_final/lhe_upsilon_ccbar_0001.lhe' from LFN list Error: invalid parameter(s)"}]
+INFO 2026-06-11 01:54:30.672 UTC: 	 Fatal error trying to connect to https://cmsweb.cern.ch:8443/dbs/prod/global/DBSReader/files?logical_file_name=root%3A%2F%2Feoshome-m.cern.ch%3A1094%2F%2Feos%2Fuser%2Fm%2Fmlopesdo%2FDoutorado%2FMonte_Carlo%2FSPS%2Fupsilon_ccbar_3s11%2Flhe_final%2Flhe_upsilon_ccbar_0001.lhe&validFileOnly=False&detail=True using logical_file_name=root%3A%2F%2Feoshome-m.cern.ch%3A1094%2F%2Feos%2Fuser%2Fm%2Fmlopesdo%2FDoutorado%2FMonte_Carlo%2FSPS%2Fupsilon_ccbar_3s11%2Flhe_final%2Flhe_upsilon_ccbar_0001.lhe&validFileOnly=False&detail=True.
+exit code from curl = 0
+HTTP code/reason = 400/Bad Request .  stdout:
+[{"error":{"reason":"DBSError Code:114 Description:DBS validation error when wrong pattern is provided Function:dbs.validator.Check Message:unable to match 'logical_file_name' value 'root://eoshome-m.cern.ch:1094//eos/user/m/mlopesdo/Doutorado/Monte_Carlo/SPS/upsilon_ccbar_3s11/lhe_final/lhe_upsilon_ccbar_0001.lhe' from LFN list Error: invalid parameter(s)","message":"not str type","function":"dbs.Validate","code":113,"stacktrace":"\ngoroutine 9886346254 [running]:\ngithub.com/dmwm/dbs2go/dbs.Error({0xb2ca20?, 0xc000094a50?}, 0x71, {0xa3fb6b, 0xc}, {0xa3fb77, 0xc})\n\t/go/src/github.com/vkuznet/dbs2go/dbs/errors.go:185 +0x99\ngithub.com/dmwm/dbs2go/dbs.Validate(0xc0007b25e0?)\n\t/go/src/github.com/vkuznet/dbs2go/dbs/validator.go:335 +0x394\ngithub.com/dmwm/dbs2go/web.validateMiddleware.func1({0xb2f790, 0xc000b88660}, 0xc000864240)\n\t/go/src/github.com/vkuznet/dbs2go/web/middlewares.go:91 +0x7b\nnet/http.HandlerFunc.ServeHTTP(0x10?, {0xb2f790?, 0xc000b88660?}, 0x41c6a5?)\n\t/usr/local/go/src/net/http/server.go:2171 +0x29\ngithub.com/dmwm/dbs2go/web.authMiddleware.func1({0xb2f790, 0xc000b88660}, 0xc000864240)\n\t/go/src/github.com/vkuznet/dbs2go/web/middlewares.go:79 +0x363\nnet/http.HandlerFunc.ServeHTTP(0x7f5be860c6a8?, {0xb2f790?, 0xc000b88660?}, 0x10?)\n\t/usr/local/go/src/net/http/server.go:2171 +0x29\ngithub.com/vkuznet/auth-proxy-server/logging.LoggingMiddleware.func1({0xb2f598, 0xc0000ee620}, 0xc000864240)\n\t/go/pkg/mod/github.com/vkuznet/auth-proxy-s"},"http":{"method":"GET","code":400,"timestamp":"2026-06-11 01:54:30.66595215 +0000 UTC m=+2662841.925960547","path":"/dbs/prod/global/DBSReader/files?logical_file_name=root://eoshome-m.cern.ch:1094//eos/user/m/mlopesdo/Doutorado/Monte_Carlo/SPS/upsilon_ccbar_3s11/lhe_final/lhe_upsilon_ccbar_0001.lhe\u0026validFileOnly=False\u0026detail=True","user_agent":"CRABClient/v3.251020","x_forwarded_host":"cmsweb-k8s-prodsrv2.cern.ch","x_forwarded_for":"188.184.75.82","remote_addr":"10.100.216.64:43278"},"exception":400,"type":"HTTPError","message":"DBSError Code:113 Description:DBS validation error, e.g. input parameter does not match lexicon rules Function:dbs.Validate Message:not str type Error: nested DBSError Code:114 Description:DBS validation error when wrong pattern is provided Function:dbs.validator.Check Message:unable to match 'logical_file_name' value 'root://eoshome-m.cern.ch:1094//eos/user/m/mlopesdo/Doutorado/Monte_Carlo/SPS/upsilon_ccbar_3s11/lhe_final/lhe_upsilon_ccbar_0001.lhe' from LFN list Error: invalid parameter(s)"}]
+INFO 2026-06-11 01:54:30.672 UTC: 	 The server answered with an error.
+DEBUG 2026-06-11 01:54:30.672 UTC: 	 
+ERROR 2026-06-11 01:54:30.672 UTC: 	 Caught RESTInterfaceException exception
+Traceback (most recent call last):
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.251020.00/bin/crab.py", line 157, in <module>
+    client()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.251020.00/bin/crab.py", line 142, in __call__
+    returnDict = self.cmd()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.251020.00/lib/CRABClient/Commands/checkfile.py", line 55, in __call__
+    found, validInDBS = self.checkFileInDBS()
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.251020.00/lib/CRABClient/Commands/checkfile.py", line 124, in checkFileInDBS
+    fs, rc, msg = dbsReader.get(uri="files", data=urlencode(query))
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.251020.00/lib/CRABClient/RestInterfaces.py", line 133, in get
+    return self.makeRequest(uri=uri, data=data, verb='GET')
+  File "/cvmfs/cms.cern.ch/share/cms/crab-prod/v3.251020.00/lib/CRABClient/RestInterfaces.py", line 237, in makeRequest
+    raise RESTInterfaceException(stderr)
+CRABClient.ClientExceptions.RESTInterfaceException:   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0*   Trying 188.184.75.82:8443...
+* Connected to cmsweb.cern.ch (188.184.75.82) port 8443 (#0)
+* ALPN, offering http/1.1
+*  CAfile: /etc/pki/tls/certs/ca-bundle.crt
+*  CApath: /etc/grid-security/certificates/
+* TLSv1.0 (OUT), TLS header, Certificate Status (22):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Client hello (1):
+} [512 bytes data]
+* TLSv1.2 (IN), TLS header, Certificate Status (22):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Server hello (2):
+{ [122 bytes data]
+* TLSv1.2 (IN), TLS header, Finished (20):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS change cipher, Change cipher spec (1):
+{ [1 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):
+{ [25 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Request CERT (13):
+{ [8668 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Certificate (11):
+{ [2064 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, CERT verify (15):
+{ [264 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Finished (20):
+{ [36 bytes data]
+* TLSv1.2 (OUT), TLS header, Finished (20):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):
+} [1 bytes data]
+* TLSv1.2 (OUT), TLS header, Supplemental data (23):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Certificate (11):
+} [6361 bytes data]
+* TLSv1.2 (OUT), TLS header, Supplemental data (23):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, CERT verify (15):
+} [264 bytes data]
+* TLSv1.2 (OUT), TLS header, Supplemental data (23):
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Finished (20):
+} [36 bytes data]
+* SSL connection using TLSv1.3 / TLS_AES_128_GCM_SHA256
+* ALPN, server accepted to use http/1.1
+* Server certificate:
+*  subject: DC=ch; DC=cern; OU=computers; CN=cmsweb.cern.ch
+*  start date: Jun  3 17:33:25 2026 GMT
+*  expire date: Jul  8 17:33:25 2027 GMT
+*  subjectAltName: host "cmsweb.cern.ch" matched cert's "cmsweb.cern.ch"
+*  issuer: DC=ch; DC=cern; CN=CERN Grid Certification Authority
+*  SSL certificate verify ok.
+* TLSv1.2 (OUT), TLS header, Supplemental data (23):
+} [5 bytes data]
+> GET /dbs/prod/global/DBSReader/files?logical_file_name=root%3A%2F%2Feoshome-m.cern.ch%3A1094%2F%2Feos%2Fuser%2Fm%2Fmlopesdo%2FDoutorado%2FMonte_Carlo%2FSPS%2Fupsilon_ccbar_3s11%2Flhe_final%2Flhe_upsilon_ccbar_0001.lhe&validFileOnly=False&detail=True HTTP/1.1
+> Host: cmsweb.cern.ch:8443
+> User-Agent: CRABClient/v3.251020
+> Accept: */*
+> Content-type: application/json
+> Content-Length: 212
+> 
+} [212 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):
+{ [6475 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+* Mark bundle as not supporting multiuse
+< HTTP/1.1 400 Bad Request
+< Content-Type: application/json
+< Date: Thu, 11 Jun 2026 01:54:30 GMT
+< Response-Proto: HTTP/1.1
+< Response-Status: 400 Bad Request
+< Response-Status-Code: 400
+< Response-Time: 4.917992ms
+< Response-Time-Seconds: 0.004918443
+< X-Content-Type-Options: bla
+< Transfer-Encoding: chunked
+< 
+{ [882 bytes data]
+* TLSv1.2 (IN), TLS header, Supplemental data (23):
+{ [5 bytes data]
+100  2742    0  2530  100   212  95392   7993 --:--:-- --:--:-- --:--:--  102k
+* Connection #0 to host cmsweb.cern.ch left intact
+[{"error":{"reason":"DBSError Code:114 Description:DBS validation error when wrong pattern is provided Function:dbs.validator.Check Message:unable to match 'logical_file_name' value 'root://eoshome-m.cern.ch:1094//eos/user/m/mlopesdo/Doutorado/Monte_Carlo/SPS/upsilon_ccbar_3s11/lhe_final/lhe_upsilon_ccbar_0001.lhe' from LFN list Error: invalid parameter(s)","message":"not str type","function":"dbs.Validate","code":113,"stacktrace":"\ngoroutine 9886346254 [running]:\ngithub.com/dmwm/dbs2go/dbs.Error({0xb2ca20?, 0xc000094a50?}, 0x71, {0xa3fb6b, 0xc}, {0xa3fb77, 0xc})\n\t/go/src/github.com/vkuznet/dbs2go/dbs/errors.go:185 +0x99\ngithub.com/dmwm/dbs2go/dbs.Validate(0xc0007b25e0?)\n\t/go/src/github.com/vkuznet/dbs2go/dbs/validator.go:335 +0x394\ngithub.com/dmwm/dbs2go/web.validateMiddleware.func1({0xb2f790, 0xc000b88660}, 0xc000864240)\n\t/go/src/github.com/vkuznet/dbs2go/web/middlewares.go:91 +0x7b\nnet/http.HandlerFunc.ServeHTTP(0x10?, {0xb2f790?, 0xc000b88660?}, 0x41c6a5?)\n\t/usr/local/go/src/net/http/server.go:2171 +0x29\ngithub.com/dmwm/dbs2go/web.authMiddleware.func1({0xb2f790, 0xc000b88660}, 0xc000864240)\n\t/go/src/github.com/vkuznet/dbs2go/web/middlewares.go:79 +0x363\nnet/http.HandlerFunc.ServeHTTP(0x7f5be860c6a8?, {0xb2f790?, 0xc000b88660?}, 0x10?)\n\t/usr/local/go/src/net/http/server.go:2171 +0x29\ngithub.com/vkuznet/auth-proxy-server/logging.LoggingMiddleware.func1({0xb2f598, 0xc0000ee620}, 0xc000864240)\n\t/go/pkg/mod/github.com/vkuznet/auth-proxy-s"},"http":{"method":"GET","code":400,"timestamp":"2026-06-11 01:54:30.66595215 +0000 UTC m=+2662841.925960547","path":"/dbs/prod/global/DBSReader/files?logical_file_name=root://eoshome-m.cern.ch:1094//eos/user/m/mlopesdo/Doutorado/Monte_Carlo/SPS/upsilon_ccbar_3s11/lhe_final/lhe_upsilon_ccbar_0001.lhe\u0026validFileOnly=False\u0026detail=True","user_agent":"CRABClient/v3.251020","x_forwarded_host":"cmsweb-k8s-prodsrv2.cern.ch","x_forwarded_for":"188.184.75.82","remote_addr":"10.100.216.64:43278"},"exception":400,"type":"HTTPError","message":"DBSError Code:113 Description:DBS validation error, e.g. input parameter does not match lexicon rules Function:dbs.Validate Message:not str type Error: nested DBSError Code:114 Description:DBS validation error when wrong pattern is provided Function:dbs.validator.Check Message:unable to match 'logical_file_name' value 'root://eoshome-m.cern.ch:1094//eos/user/m/mlopesdo/Doutorado/Monte_Carlo/SPS/upsilon_ccbar_3s11/lhe_final/lhe_upsilon_ccbar_0001.lhe' from LFN list Error: invalid parameter(s)"}]
